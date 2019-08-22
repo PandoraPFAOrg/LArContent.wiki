@@ -18,7 +18,7 @@ Neutrino Validation
     </algorithm>
 
 Test Beam Validation
-    <algorithm type = "LArTestBeamEventValidation">
+"    <algorithm type = "LArTestBeamEventValidation">
         <CaloHitListName>CaloHitList2D</CaloHitListName>
         <MCParticleListName>Input</MCParticleListName>
         <PfoListName>RecreatedPfos</PfoListName>
@@ -27,7 +27,7 @@ Test Beam Validation
         <WriteToTree>false</WriteToTree>
         <OutputTree>Validation</OutputTree>
         <OutputFile>Validation.root</OutputFile>
-    </algorithm>
+    </algorithm>"
 
 Test Beam Hierarchy Validation
     <algorithm type = "LArTestBeamHierarchyEventValidation">
