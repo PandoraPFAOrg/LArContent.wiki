@@ -5,38 +5,10 @@ The derived classes contain two functions that overwrite the virtual functions i
 Examples of the necessary xml block for running the three current derived algorithms are given below.
 
 Neutrino Validation
-    <algorithm type = "LArEventValidation">
-        <CaloHitListName>CaloHitList2D</CaloHitListName>
-        <MCParticleListName>Input</MCParticleListName>
-        <PfoListName>RecreatedPfos</PfoListName>
-        <UseTrueNeutrinosOnly>false</UseTrueNeutrinosOnly>
-        <PrintAllToScreen>false</PrintAllToScreen>
-        <PrintMatchingToScreen>true</PrintMatchingToScreen>
-        <WriteToTree>false</WriteToTree>
-        <OutputTree>Validation</OutputTree>
-        <OutputFile>Validation.root</OutputFile>
-    </algorithm>
+    ``<algorithm type = "LArEventValidation"\>``
 
 Test Beam Validation
-"    <algorithm type = "LArTestBeamEventValidation">
-        <CaloHitListName>CaloHitList2D</CaloHitListName>
-        <MCParticleListName>Input</MCParticleListName>
-        <PfoListName>RecreatedPfos</PfoListName>
-        <PrintAllToScreen>false</PrintAllToScreen>
-        <PrintMatchingToScreen>true</PrintMatchingToScreen>
-        <WriteToTree>false</WriteToTree>
-        <OutputTree>Validation</OutputTree>
-        <OutputFile>Validation.root</OutputFile>
-    </algorithm>"
+    ``<algorithm type = "LArTestBeamEventValidation"\>``
 
 Test Beam Hierarchy Validation
-    <algorithm type = "LArTestBeamHierarchyEventValidation">
-        <CaloHitListName>CaloHitList2D</CaloHitListName>
-        <MCParticleListName>Input</MCParticleListName>
-        <PfoListName>RecreatedPfos</PfoListName>
-        <PrintAllToScreen>false</PrintAllToScreen>
-        <PrintMatchingToScreen>true</PrintMatchingToScreen>
-        <WriteToTree>false</WriteToTree>
-        <OutputTree>Validation</OutputTree>
-        <OutputFile>Validation.root</OutputFile>
-    </algorithm>
+    ``<algorithm type = "LArTestBeamHierarchyEventValidation"\>``
